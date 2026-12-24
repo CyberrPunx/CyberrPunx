@@ -49,15 +49,64 @@
 
 <h2><img src="assets/projects.svg" alt="03 / Active missions — Projects" width="100%"/></h2>
 
+
 <table>
-<tr>
-<td width="50%" valign="top">
-<strong>SENAINEXUS</strong>
-<p>Academic social networking project designed to connect students and support an interactive community.</p>
-<code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>MySQL</code>
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+
+      <h3>◈ NEXUS — Final Version</h3>
+
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-COMPLETED-00f5ff?style=for-the-badge&labelColor=090418" alt="Completed"/>
+      </p>
+
+      <p>
+        A full-stack academic social networking platform developed at SENAI BA,
+        featuring authentication, community interactions, notifications,
+        user profiles and administrative management.
+      </p>
+
+      <img src="https://img.shields.io/badge/React-090418?style=flat-square&logo=react&logoColor=00f5ff" alt="React"/>
+      <img src="https://img.shields.io/badge/Vite-090418?style=flat-square&logo=vite&logoColor=ff007f" alt="Vite"/>
+      <img src="https://img.shields.io/badge/Node.js-090418?style=flat-square&logo=nodedotjs&logoColor=00f5ff" alt="Node.js"/>
+      <img src="https://img.shields.io/badge/Express-090418?style=flat-square&logo=express&logoColor=ff007f" alt="Express"/>
+      <img src="https://img.shields.io/badge/Prisma-090418?style=flat-square&logo=prisma&logoColor=00f5ff" alt="Prisma"/>
+      <img src="https://img.shields.io/badge/MariaDB-090418?style=flat-square&logo=mariadb&logoColor=ff007f" alt="MariaDB"/>
+
+      <br/><br/>
+
+      <a href="https://github.com/cyberrpunx/NEXUS">
+        <img src="https://img.shields.io/badge/VIEW_FINAL_PROJECT-090418?style=for-the-badge&logo=github&logoColor=00f5ff" alt="View Final Project"/>
+      </a>
+
+    </td>
+    <td width="50%" valign="top">
+
+      <h3>◈ NEXUS — Original Prototype</h3>
+
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-PROTOTYPE-ff007f?style=for-the-badge&labelColor=090418" alt="Prototype"/>
+      </p>
+
+      <p>
+        The initial academic prototype developed during my Software Development
+        course at SENAI BA. This repository preserves the early stages of NEXUS
+        and demonstrates its evolution into a full-stack application.
+      </p>
+
+      <img src="https://img.shields.io/badge/HTML5-090418?style=flat-square&logo=html5&logoColor=ff007f" alt="HTML5"/>
+      <img src="https://img.shields.io/badge/CSS3-090418?style=flat-square&logo=css&logoColor=00f5ff" alt="CSS3"/>
+
+      <br/><br/>
+
+      <a href="https://github.com/cyberrpunx/senainexus_project">
+        <img src="https://img.shields.io/badge/VIEW_ORIGINAL_PROTOTYPE-090418?style=for-the-badge&logo=github&logoColor=ff007f" alt="View Original Prototype"/>
+      </a>
+
+    </td>
+  </tr>
 </table>
+
 <p align="center"><a href="https://github.com/cyberrpunx?tab=repositories">Explore my GitHub repositories</a></p>
 
 <h2><img src="assets/stats.svg" alt="04 / System analytics — GitHub stats" width="100%"/></h2>
