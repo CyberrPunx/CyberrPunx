@@ -1,0 +1,50 @@
+
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: '0 6,18 * * *'
+
+  workflow_dispatch:
+
+  push:
+    paths:
+      - '.github/workflows/snake.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cyberpunx-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate CyberPunx Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-neon.svg?color_snake=#FF007F&color_dots=#090418,#075260,#0B8C9C,#00F5FF,#E0FBFC
+
+      - name: Commit generated SVG
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/snake-neon.svg
+
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "chore: refresh contribution snake"
+            git push
+          fi
