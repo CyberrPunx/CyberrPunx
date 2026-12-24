@@ -3,14 +3,14 @@
 <img src="assets/banner.svg" alt="CyberPunx — full-stack developer in progress" width="100%"/>
 <img src="assets/terminal.svg" alt="Building modern front-end and full-stack projects" width="100%"/>
 <p>
-<img src="https://komarev.com/ghpvc/?username=cyberrpunx&amp;label=PROFILE%20VIEWS&amp;color=ff007f&amp;style=for-the-badge" alt="Profile views"/>
-<a href="https://github.com/cyberrpunx?tab=followers"><img src="https://img.shields.io/github/followers/cyberrpunx?label=FOLLOWERS&amp;color=00f5ff&amp;labelColor=090418&amp;style=for-the-badge" alt="Followers"/></a>
+<img src="https://komarev.com/ghpvc/?username=cyberrpunx&amp;label=PROFILE%20VIEWS&amp;color=0078C8&amp;style=for-the-badge" alt="Profile views"/>
+<a href="https://github.com/cyberrpunx?tab=followers"><img src="https://img.shields.io/github/followers/cyberrpunx?label=FOLLOWERS&amp;color=00BFFF&amp;labelColor=080C12&amp;style=for-the-badge" alt="Followers"/></a>
 </p>
 </div>
 
 <h2><img src="assets/about.svg" alt="01 / Netrunner profile — About me" width="100%"/></h2>
 
-<p>Hey! I'm <strong>CyberPunx</strong>, a Software Engineering graduated at <strong>SENAI BA</strong> in Brazil. I'm an early-career developer working toward full-stack development, with a particular passion for front-end development, modern interfaces and creative digital experiences.</p>
+<p>Hey! I'm <strong>CyberPunx</strong>, a Software Development graduate from <strong>SENAI BA</strong> in Brazil. I'm an early-career developer working toward full-stack development, with a particular passion for front-end development, modern interfaces and creative digital experiences.</p>
 
 <ul>
 <li><strong>Currently learning:</strong> Python, HTML, CSS, JavaScript, React and MySQL.</li>
@@ -55,25 +55,25 @@
 <tr>
 <td width="50%" valign="top">
 <h3>◈ NEXUS — Final Version</h3>
-<p><img src="https://img.shields.io/badge/STATUS-COMPLETED-00f5ff?style=for-the-badge&amp;labelColor=090418" alt="Completed"/></p>
+<p><img src="https://img.shields.io/badge/STATUS-COMPLETED-00BFFF?style=for-the-badge&amp;labelColor=080C12" alt="Completed"/></p>
 <p>A full-stack academic social networking platform developed at SENAI BA, featuring authentication, community interactions, notifications, user profiles and administrative management.</p>
-<img src="https://img.shields.io/badge/React-090418?style=flat-square&amp;logo=react&amp;logoColor=00f5ff" alt="React"/>
-<img src="https://img.shields.io/badge/Vite-090418?style=flat-square&amp;logo=vite&amp;logoColor=ff007f" alt="Vite"/>
-<img src="https://img.shields.io/badge/Node.js-090418?style=flat-square&amp;logo=nodedotjs&amp;logoColor=00f5ff" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-090418?style=flat-square&amp;logo=express&amp;logoColor=ff007f" alt="Express"/>
-<img src="https://img.shields.io/badge/Prisma-090418?style=flat-square&amp;logo=prisma&amp;logoColor=00f5ff" alt="Prisma"/>
-<img src="https://img.shields.io/badge/MariaDB-090418?style=flat-square&amp;logo=mariadb&amp;logoColor=ff007f" alt="MariaDB"/>
+<img src="https://img.shields.io/badge/React-080C12?style=flat-square&amp;logo=react&amp;logoColor=00BFFF" alt="React"/>
+<img src="https://img.shields.io/badge/Vite-080C12?style=flat-square&amp;logo=vite&amp;logoColor=0078C8" alt="Vite"/>
+<img src="https://img.shields.io/badge/Node.js-080C12?style=flat-square&amp;logo=nodedotjs&amp;logoColor=00BFFF" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-080C12?style=flat-square&amp;logo=express&amp;logoColor=0078C8" alt="Express"/>
+<img src="https://img.shields.io/badge/Prisma-080C12?style=flat-square&amp;logo=prisma&amp;logoColor=00BFFF" alt="Prisma"/>
+<img src="https://img.shields.io/badge/MariaDB-080C12?style=flat-square&amp;logo=mariadb&amp;logoColor=0078C8" alt="MariaDB"/>
 <br/><br/>
-<a href="https://github.com/cyberrpunx/NEXUS"><img src="https://img.shields.io/badge/VIEW_FINAL_PROJECT-090418?style=for-the-badge&amp;logo=github&amp;logoColor=00f5ff" alt="View Final Project"/></a>
+<a href="https://github.com/cyberrpunx/NEXUS"><img src="https://img.shields.io/badge/VIEW_FINAL_PROJECT-080C12?style=for-the-badge&amp;logo=github&amp;logoColor=00BFFF" alt="View Final Project"/></a>
 </td>
 <td width="50%" valign="top">
 <h3>◈ NEXUS — Original Prototype</h3>
-<p><img src="https://img.shields.io/badge/STATUS-PROTOTYPE-ff007f?style=for-the-badge&amp;labelColor=090418" alt="Prototype"/></p>
+<p><img src="https://img.shields.io/badge/STATUS-PROTOTYPE-0078C8?style=for-the-badge&amp;labelColor=080C12" alt="Prototype"/></p>
 <p>The initial academic prototype developed during my Software Development course at SENAI BA. This repository preserves the early stages of NEXUS and demonstrates its evolution into a full-stack application.</p>
-<img src="https://img.shields.io/badge/HTML5-090418?style=flat-square&amp;logo=html5&amp;logoColor=ff007f" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-090418?style=flat-square&amp;logo=css&amp;logoColor=00f5ff" alt="CSS3"/>
+<img src="https://img.shields.io/badge/HTML5-080C12?style=flat-square&amp;logo=html5&amp;logoColor=0078C8" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-080C12?style=flat-square&amp;logo=css&amp;logoColor=00BFFF" alt="CSS3"/>
 <br/><br/>
-<a href="https://github.com/cyberrpunx/senainexus_project"><img src="https://img.shields.io/badge/VIEW_ORIGINAL_PROTOTYPE-090418?style=for-the-badge&amp;logo=github&amp;logoColor=ff007f" alt="View Original Prototype"/></a>
+<a href="https://github.com/cyberrpunx/senainexus_project"><img src="https://img.shields.io/badge/VIEW_ORIGINAL_PROTOTYPE-080C12?style=for-the-badge&amp;logo=github&amp;logoColor=0078C8" alt="View Original Prototype"/></a>
 </td>
 </tr>
 </table>
@@ -83,17 +83,17 @@
 <h2><img src="assets/stats.svg" alt="04 / System analytics — GitHub stats" width="100%"/></h2>
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=cyberrpunx&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=090418&amp;title_color=ff007f&amp;text_color=e0fbfc&amp;icon_color=00f5ff&amp;border_color=00f5ff&amp;border_radius=8" alt="GitHub statistics" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyberrpunx&amp;layout=compact&amp;langs_count=8&amp;bg_color=090418&amp;title_color=ff007f&amp;text_color=e0fbfc&amp;icon_color=00f5ff&amp;border_color=ff007f&amp;border_radius=8" alt="Most used languages" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=cyberrpunx&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=080C12&amp;title_color=0078C8&amp;text_color=E8F6FF&amp;icon_color=00BFFF&amp;border_color=00BFFF&amp;border_radius=8" alt="GitHub statistics" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyberrpunx&amp;layout=compact&amp;langs_count=8&amp;bg_color=080C12&amp;title_color=0078C8&amp;text_color=E8F6FF&amp;border_color=0078C8&amp;border_radius=8" alt="Most used languages" width="49%"/>
 <br/><br/>
-<img src="https://streak-stats.demolab.com?user=cyberrpunx&amp;background=090418&amp;border=00f5ff&amp;stroke=ff007f&amp;ring=ff007f&amp;fire=00f5ff&amp;currStreakNum=00f5ff&amp;sideNums=00f5ff&amp;currStreakLabel=ff007f&amp;sideLabels=ff007f&amp;dates=e0fbfc" alt="Contribution streak" width="79%"/>
+<img src="https://streak-stats.demolab.com?user=cyberrpunx&amp;background=080C12&amp;border=00BFFF&amp;stroke=0078C8&amp;ring=0078C8&amp;fire=00BFFF&amp;currStreakNum=00BFFF&amp;sideNums=00BFFF&amp;currStreakLabel=0078C8&amp;sideLabels=0078C8&amp;dates=E8F6FF" alt="Contribution streak" width="79%"/>
 <br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cyberrpunx&amp;bg_color=090418&amp;color=00f5ff&amp;line=ff007f&amp;point=00f5ff&amp;area=true&amp;area_color=ff007f&amp;border_color=00f5ff&amp;custom_title=CyberPunx%20Contribution%20Network" alt="Contribution activity graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=cyberrpunx&amp;bg_color=080C12&amp;color=00BFFF&amp;line=0078C8&amp;point=00BFFF&amp;area=true&amp;area_color=0078C8&amp;border_color=00BFFF&amp;custom_title=CyberPunx%20Contribution%20Network" alt="Contribution activity graph" width="100%"/>
 </div>
 
 <h2><img src="assets/trophies.svg" alt="05 / Achievement database — Trophies" width="100%"/></h2>
 
-<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=cyberrpunx&amp;theme=synthwave&amp;no-frame=true&amp;no-bg=true&amp;column=4&amp;margin-w=8" alt="GitHub trophies" width="100%"/></p>
+<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=cyberrpunx&amp;theme=nord&amp;no-frame=true&amp;no-bg=true&amp;column=4&amp;margin-w=8" alt="GitHub trophies" width="100%"/></p>
 
 <h2><img src="assets/snake.svg" alt="06 / Contribution matrix — Snake" width="100%"/></h2>
 
@@ -102,11 +102,11 @@
 <h2><img src="assets/contact.svg" alt="07 / Establish connection — Contact" width="100%"/></h2>
 
 <p align="center">
-<a href="https://github.com/cyberrpunx"><img src="https://img.shields.io/badge/GitHub-090418?style=for-the-badge&amp;logo=github&amp;logoColor=00f5ff" alt="GitHub"/></a>
+<a href="https://github.com/cyberrpunx"><img src="https://img.shields.io/badge/GitHub-080C12?style=for-the-badge&amp;logo=github&amp;logoColor=00BFFF" alt="GitHub"/></a>
 <!-- Replace the generic social links with your own profile URLs. -->
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-090418?style=for-the-badge&amp;logo=linkedin&amp;logoColor=ff007f" alt="LinkedIn"/></a>
-<a href="https://discord.com/"><img src="https://img.shields.io/badge/Discord-090418?style=for-the-badge&amp;logo=discord&amp;logoColor=00f5ff" alt="Discord"/></a>
-<a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/Instagram-090418?style=for-the-badge&amp;logo=instagram&amp;logoColor=ff007f" alt="Instagram"/></a>
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-080C12?style=for-the-badge&amp;logo=linkedin&amp;logoColor=0078C8" alt="LinkedIn"/></a>
+<a href="https://discord.com/"><img src="https://img.shields.io/badge/Discord-080C12?style=for-the-badge&amp;logo=discord&amp;logoColor=00BFFF" alt="Discord"/></a>
+<a href="https://www.instagram.com/"><img src="https://img.shields.io/badge/Instagram-080C12?style=for-the-badge&amp;logo=instagram&amp;logoColor=0078C8" alt="Instagram"/></a>
 </p>
 <p align="center">Always open to learning, sharing ideas and building something new.</p>
 

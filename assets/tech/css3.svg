@@ -2,5 +2,5 @@
 <title>CSS3</title>
 <defs></defs>
 <style></style>
-<path d="M1 9L9 1H166L179 14V50L170 59H1Z" fill="#090418" stroke="#FF007F"/><path d="M9 9H48V50H9Z" fill="#FF007F" fill-opacity=".12" stroke="#FF007F" stroke-opacity=".7"/><text x="28" y="34" fill="#FF007F" font-family="Consolas, Liberation Mono, monospace" font-size="13" text-anchor="middle" font-weight="bold">CSS</text><text x="56" y="35" fill="#E0FBFC" font-family="Verdana, Arial, sans-serif" font-size="14" font-weight="bold">CSS3</text><path d="M151 51H167L173 45" fill="none" stroke="#FF007F" stroke-opacity="0.85" stroke-width="1"/>
+<path d="M1 9L9 1H166L179 14V50L170 59H1Z" fill="#080C12" stroke="#0078C8"/><path d="M9 9H48V50H9Z" fill="#0078C8" fill-opacity=".12" stroke="#0078C8" stroke-opacity=".7"/><text x="28" y="34" fill="#0078C8" font-family="Consolas, Liberation Mono, monospace" font-size="13" text-anchor="middle" font-weight="bold">CSS</text><text x="56" y="35" fill="#E8F6FF" font-family="Verdana, Arial, sans-serif" font-size="14" font-weight="bold">CSS3</text><path d="M151 51H167L173 45" fill="none" stroke="#0078C8" stroke-opacity="0.85" stroke-width="1"/>
 </svg>

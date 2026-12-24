@@ -2,5 +2,5 @@
 <title>HTML5</title>
 <defs></defs>
 <style></style>
-<path d="M1 9L9 1H166L179 14V50L170 59H1Z" fill="#090418" stroke="#00F5FF"/><path d="M9 9H48V50H9Z" fill="#00F5FF" fill-opacity=".12" stroke="#00F5FF" stroke-opacity=".7"/><text x="28" y="34" fill="#00F5FF" font-family="Consolas, Liberation Mono, monospace" font-size="13" text-anchor="middle" font-weight="bold">HTML</text><text x="56" y="35" fill="#E0FBFC" font-family="Verdana, Arial, sans-serif" font-size="14" font-weight="bold">HTML5</text><path d="M151 51H167L173 45" fill="none" stroke="#00F5FF" stroke-opacity="0.85" stroke-width="1"/>
+<path d="M1 9L9 1H166L179 14V50L170 59H1Z" fill="#080C12" stroke="#00BFFF"/><path d="M9 9H48V50H9Z" fill="#00BFFF" fill-opacity=".12" stroke="#00BFFF" stroke-opacity=".7"/><text x="28" y="34" fill="#00BFFF" font-family="Consolas, Liberation Mono, monospace" font-size="13" text-anchor="middle" font-weight="bold">HTML</text><text x="56" y="35" fill="#E8F6FF" font-family="Verdana, Arial, sans-serif" font-size="14" font-weight="bold">HTML5</text><path d="M151 51H167L173 45" fill="none" stroke="#00BFFF" stroke-opacity="0.85" stroke-width="1"/>
 </svg>
