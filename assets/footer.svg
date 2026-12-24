@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="122" viewBox="0 0 960 122" role="img">
+<title>The future is written in code</title>
+<defs><linearGradient id="neon"><stop stop-color="#FF007F"/><stop offset="1" stop-color="#00F5FF"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#00F5FF" stroke-opacity=".075"/></pattern>
+<radialGradient id="halo"><stop stop-color="#FF007F" stop-opacity=".19"/><stop offset="1" stop-color="#090418" stop-opacity="0"/></radialGradient>
+<clipPath id="slices"><path d="M0 133H960V141H0Z M0 178H960V184H0Z"/></clipPath></defs>
+<style></style>
+<rect width="960" height="122" fill="#090418"/><rect width="960" height="122" fill="url(#grid)"/><path d="M0 2H325L345 18H615L635 2H960" fill="none" stroke="#00F5FF" stroke-opacity="1" stroke-width="2"/><text x="480" y="49" fill="#E0FBFC" font-family="Consolas, Liberation Mono, monospace" font-size="25" text-anchor="middle" font-weight="bold">THE FUTURE IS WRITTEN IN CODE.</text><text x="480" y="78" fill="#00F5FF" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="middle">STAY CURIOUS  /  KEEP LEARNING  /  KEEP BUILDING</text><path d="M0 119H335L350 106H610L625 119H960" fill="none" stroke="#FF007F" stroke-opacity="1" stroke-width="2"/><text x="480" y="104" fill="#FF007F" font-family="Consolas, Liberation Mono, monospace" font-size="12" text-anchor="middle">CYBERPUNX // END OF TRANSMISSION</text>
+</svg>

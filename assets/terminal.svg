@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="70" viewBox="0 0 960 70" role="img">
+<title>Building modern front-end and full-stack projects</title>
+<defs></defs>
+<style>@keyframes sweep{0%{transform:translateY(0);opacity:0} 20%{opacity:.45} 80%{opacity:.45} 100%{transform:translateY(260px);opacity:0}}
+@keyframes glitch{0%,88%,100%{transform:translateX(0);opacity:0} 90%{transform:translateX(7px);opacity:.65} 94%{transform:translateX(-4px);opacity:.45} 97%{opacity:0}}
+@keyframes signal{0%,100%{opacity:.8}50%{opacity:.25}}
+.scan{animation:sweep 8s linear infinite;opacity:0}.glitch{animation:glitch 7s ease-in-out infinite;opacity:0}.signal{animation:signal 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.scan,.glitch,.signal{animation:none}.scan,.glitch{opacity:0}}</style>
+<path d="M0 12L12 0H948L960 12V70H0Z" fill="#090418" stroke="#00F5FF"/><path d="M0 0H8V70H0Z" fill="#FF007F"/><text x="26" y="29" fill="#E0FBFC" font-family="Consolas, Liberation Mono, monospace" font-size="22" font-weight="bold">&gt; Building modern front-end and full-stack projects</text><text x="26" y="54" fill="#00F5FF" font-family="Consolas, Liberation Mono, monospace" font-size="17" >  Learning at SENAI  /  Powered by games &amp; music</text><rect class="signal" x="916" y="15" width="12" height="22" fill="#FF007F"/>
+</svg>

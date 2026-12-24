@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="80" viewBox="0 0 960 80" role="img">
+<title>NETRUNNER PROFILE</title>
+<defs></defs>
+<style></style>
+<path d="M1 14L14 1H945L959 15V63L943 79H1Z" fill="#090418" stroke="#00F5FF" stroke-width="2"/><path d="M1 14L14 1H81L64 79H1Z" fill="#00F5FF" fill-opacity=".13"/><rect x="1" y="19" width="5" height="42" fill="#00F5FF"/><text x="17" y="50" fill="#00F5FF" font-family="Consolas, Liberation Mono, monospace" font-size="29" font-weight="bold">01</text><text x="92" y="48" fill="#E0FBFC" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="bold">NETRUNNER PROFILE</text><text x="935" y="42" fill="#00F5FF" font-family="Consolas, Liberation Mono, monospace" font-size="15" text-anchor="end">ABOUT ME</text><path d="M730 58H902L914 46H940" fill="none" stroke="#FF007F" stroke-opacity="0.7" stroke-width="2"/><path d="M940 5L956 21M933 5L955 27" stroke="#FF007F" stroke-width="2"/>
+</svg>
