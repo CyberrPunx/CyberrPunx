@@ -97,7 +97,7 @@
 
 <h2><img src="assets/snake.svg?v=4" alt="06 / Contribution matrix — Snake" width="100%"/></h2>
 
-<p align="center"><img src="assets/snake-neon.svg?v=4" alt="GitHub contribution snake animation" width="100%"/></p>
+<p align="center"><img src="assets/snake-neon.svg?v=5" alt="GitHub contribution snake animation" width="100%"/></p>
 
 <h2><img src="assets/contact.svg?v=4" alt="07 / Establish connection — Contact" width="100%"/></h2>
 
