@@ -10,7 +10,7 @@
 
 <h2><img src="assets/about.svg" alt="01 / Netrunner profile — About me" width="100%"/></h2>
 
-<p>Hey! I'm <strong>CyberPunx</strong>, a Software Engineering student at <strong>SENAI BA</strong> in Brazil. I'm an early-career developer working toward full-stack development, with a particular passion for front-end development, modern interfaces and creative digital experiences.</p>
+<p>Hey! I'm <strong>CyberPunx</strong>, a Software Engineering graduated at <strong>SENAI BA</strong> in Brazil. I'm an early-career developer working toward full-stack development, with a particular passion for front-end development, modern interfaces and creative digital experiences.</p>
 
 <ul>
 <li><strong>Currently learning:</strong> Python, HTML, CSS, JavaScript, React and MySQL.</li>
@@ -55,11 +55,6 @@
 <strong>SENAINEXUS</strong>
 <p>Academic social networking project designed to connect students and support an interactive community.</p>
 <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>MySQL</code>
-</td>
-<td width="50%" valign="top">
-<strong>VERSUSHUB</strong>
-<p>E-sports platform concept focused on gaming events, categories and competitive communities.</p>
-<code>HTML</code> <code>CSS</code> <code>JavaScript</code>
 </td>
 </tr>
 </table>
