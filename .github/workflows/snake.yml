@@ -33,7 +33,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake-neon.svg?color_snake=#00BFFF&color_dots=#080C12,#102B47,#0078C8,#00BFFF,#E8F6FF
+            assets/snake-neon.svg?color_snake=#00BFFF&color_dots=#161F2C,#193B5C,#0078C8,#00BFFF,#E8F6FF
 
       - name: Commit generated SVG
         shell: bash
